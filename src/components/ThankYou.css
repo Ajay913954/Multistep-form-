@@ -1,0 +1,40 @@
+.thank-you {
+  min-height: 450px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.thank-you-icon {
+  width: 80px;
+  margin-bottom: 35px;
+}
+
+.thank-you h1 {
+  color: hsl(213, 96%, 18%);
+  margin-bottom: 18px;
+}
+
+.thank-you p {
+  width: 90%;
+  line-height: 1.7;
+  color: hsl(231, 11%, 63%);
+}
+
+@media (max-width: 768px) {
+  .thank-you {
+    min-height: 350px;
+  }
+
+  .thank-you-icon {
+    width: 70px;
+  }
+
+  .thank-you p {
+    width: 100%;
+  }
+}

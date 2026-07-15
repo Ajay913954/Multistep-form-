@@ -1,0 +1,104 @@
+.addons-page h1 {
+  color: hsl(213, 96%, 18%);
+}
+
+.addons-page p {
+  color: hsl(231, 11%, 63%);
+  margin: 10px 0 30px;
+}
+
+.addons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.addon_card {
+  display: flex;
+  align-items: center;
+
+  border: 1px solid hsl(229, 24%, 87%);
+  border-radius: 10px;
+
+  padding: 18px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.addon_card:hover {
+  border-color: hsl(243, 100%, 62%);
+}
+
+.addon_card.selected {
+  border-color: hsl(243, 100%, 62%);
+  background: hsl(217, 100%, 97%);
+}
+
+.addon_card input {
+  width: 20px;
+  height: 20px;
+}
+
+.addon-info {
+  margin-left: 18px;
+}
+
+.addon-info h3 {
+  color: hsl(213, 96%, 18%);
+}
+
+.addon-info p {
+  margin-top: 5px;
+}
+
+.price {
+  margin-left: auto;
+  color: hsl(243, 100%, 62%);
+  font-weight: 500;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.back-btn {
+  border: none;
+  background: transparent;
+  color: hsl(231, 11%, 63%);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.next-btn {
+  border: none;
+  padding: 14px 26px;
+  border-radius: 8px;
+
+  background: hsl(213, 96%, 18%);
+  color: white;
+
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.next-btn:hover {
+  background: hsl(213, 96%, 30%);
+}
+
+@media (max-width: 768px) {
+  .addon_card {
+    padding: 15px;
+  }
+
+  .addon-info {
+    margin-left: 12px;
+  }
+
+  .buttons {
+    margin-top: 30px;
+  }
+}

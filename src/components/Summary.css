@@ -1,0 +1,88 @@
+.summary-page h1 {
+  color: hsl(213, 96%, 18%);
+}
+
+.summary-page p {
+  color: hsl(231, 11%, 63%);
+  margin: 10px 0 30px;
+}
+
+.summary-box {
+  background: hsl(217, 100%, 97%);
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.summary-plan {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summary-plan h3 {
+  color: hsl(213, 96%, 18%);
+}
+
+.change-btn {
+  border: none;
+  background: transparent;
+  color: hsl(231, 11%, 63%);
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+  margin-top: 5px;
+}
+
+.change-btn:hover {
+  color: hsl(243, 100%, 62%);
+}
+
+.summary-addon {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  color: hsl(231, 11%, 63%);
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+}
+
+.summary-total span {
+  color: hsl(231, 11%, 63%);
+}
+
+.summary-total h2 {
+  color: hsl(243, 100%, 62%);
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.back-btn {
+  border: none;
+  background: transparent;
+  color: hsl(231, 11%, 63%);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.confirm-btn {
+  border: none;
+  background: hsl(243, 100%, 62%);
+  color: white;
+  padding: 14px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.confirm-btn:hover {
+  background: hsl(243, 100%, 72%);
+}
